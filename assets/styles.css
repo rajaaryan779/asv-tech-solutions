@@ -429,3 +429,14 @@ body.modal-open { overflow: hidden; }
   .phone { width: 132px; }
   .phone-stack { gap: 8px; }
 }
+
+/* ---------- product: Ai Office ---------- */
+.product-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 56px; align-items: center; }
+.product-copy h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); }
+.product-copy .casestudy-features { margin-top: 22px; }
+.product-price { margin-top: 18px; color: var(--text-dim); }
+.product-price b { font-family: var(--font-head); font-size: 1.6rem; color: var(--text); margin-right: 6px; }
+.product-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.product-video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); background: #0a3a21; box-shadow: var(--shadow); border: 1px solid var(--border); }
+.product-note { margin-top: 12px; font-size: 0.85rem; color: var(--text-faint); }
+@media (max-width: 900px) { .product-grid { grid-template-columns: 1fr; gap: 32px; } }

@@ -373,7 +373,7 @@ body.modal-open { overflow: hidden; }
   .contact-card { padding: 26px; }
 }
 
-/* ---------- featured case study (Ai प्रशासन) ---------- */
+/* ---------- featured case study ---------- */
 .casestudy-grid {
   display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: center;
 }

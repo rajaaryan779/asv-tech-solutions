@@ -269,7 +269,7 @@ body.modal-open { overflow: hidden; }
 .thumb-2 { background: linear-gradient(135deg, #ec4899, #6c4bff); }
 .thumb-3 { background: linear-gradient(135deg, #0ea5c9, #10b981); }
 .thumb-4 { background: linear-gradient(135deg, #f59e0b, #ec4899); }
-.thumb-app { background: linear-gradient(135deg, #ff8a34, #f97316); }
+.thumb-app { background: linear-gradient(135deg, #22a559, #0f7a3c); }
 .thumb-police { background: linear-gradient(135deg, #1f6f3f, #d4a017); }
 .work-body { padding: 24px 26px 28px; }
 .work-body h3 { font-size: 1.16rem; margin-bottom: 10px; }

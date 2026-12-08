@@ -89,6 +89,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.12; letter-spacing: -
   background: var(--grad); color: #fff; font-size: 0.8rem; letter-spacing: 0.06em;
   padding: 5px 8px; border-radius: 8px;
 }
+.brand-logo { height: 44px; width: auto; display: block; }
 .brand-text { font-size: 1.02rem; letter-spacing: -0.01em; }
 
 .nav { display: flex; align-items: center; gap: 30px; }

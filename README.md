@@ -17,13 +17,15 @@ python -m http.server 5500
 
 ```
 asv-tech-solutions/
-├── index.html          # all markup / sections
+├── index.html          # homepage (all markup / sections)
 ├── privacy.html        # Privacy Policy (template - see notice at top)
 ├── terms.html          # Terms & Conditions (template - see notice at top)
 ├── assets/
-│   ├── styles.css      # light theme, gradient accents, responsive
+│   ├── site.css        # homepage styles and motion
+│   ├── site.js         # homepage interactions and contact form
+│   ├── styles.css      # styles for privacy/terms pages
 │   ├── legal.css       # extra styles for privacy/terms pages
-│   └── main.js         # nav, scroll reveal, form validation
+│   └── main.js         # scripts for privacy/terms pages
 └── README.md
 ```
 
